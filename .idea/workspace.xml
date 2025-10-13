@@ -5,10 +5,38 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fbdc84a8-ae64-4684-918a-d6637140bf42" name="Changes" comment="commit">
-      <change afterPath="$PROJECT_DIR$/day2/Day 2 - Theory/basic_numpy.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/day2/Day 2 - Theory/data/e.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/day2/Day 2 - Theory/data/tips.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day 9/binom.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/data/MS_Dhoni_ODI_record.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/data/e.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/data/tips.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/theory/dhoni.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day3/theory/first.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day4/data/MS_Dhoni_ODI_record.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day4/data/e.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day4/data/tips.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day4/first.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day5/theory/boxplot_demo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day5/theory/manual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day5/theory/percentile_cal.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day6/bill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day6/data/500_Person_Gender_Height_Weight_Index.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day6/data/Billionaires Statistics Dataset.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day6/data/SOCR-HeightWeight.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day6/data/train.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day6/first.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day6/second.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day7/smotered.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day7/titanic.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day8/data/diabetes.xls" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day8/data/diabetis.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day8/data/marathon_results_2015.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day8/data/marathon_results_2016.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day8/data/marathon_results_2017.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day8/diabetes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day8/first.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/day8/probably.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/day2/Day 2 - Theory/basic_numpy.py" beforeDir="false" afterPath="$PROJECT_DIR$/day2/Day 2 - Theory/basic_numpy.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -25,24 +53,58 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;DAI-ai-code&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/DAI-ai-code/DataAnalytics.git&quot;,
+    &quot;accountId&quot;: &quot;afe5af53-789c-4da2-a0cc-ca9e3bd74097&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
   <component name="ProjectId" id="33YM3Ltjo6MTxW7I8jL7il1fwRb" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.basic_numpy.executor&quot;: &quot;Run&quot;,
-    &quot;Python.numpy_basic.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.basic_numpy.executor": "Run",
+    "Python.bill.executor": "Run",
+    "Python.binom.executor": "Run",
+    "Python.boxplot_demo.executor": "Run",
+    "Python.dhoni.executor": "Run",
+    "Python.diabetes.executor": "Run",
+    "Python.first.executor": "Run",
+    "Python.numpy_basic.executor": "Run",
+    "Python.probably.executor": "Run",
+    "Python.second.executor": "Run",
+    "Python.smotered.executor": "Run",
+    "Python.titanic.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/dai/PycharmProjects/DataAnalytics/day8/data"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\dai\PycharmProjects\DataAnalytics\day8\data" />
+      <recent name="C:\Users\dai\PycharmProjects\DataAnalytics\day6\data" />
+      <recent name="C:\Users\dai\PycharmProjects\DataAnalytics\day4" />
+      <recent name="C:\Users\dai\PycharmProjects\DataAnalytics\day3\data" />
+      <recent name="C:\Users\dai\PycharmProjects\DataAnalytics\day3" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\dai\PycharmProjects\DataAnalytics\day2\Day 2 - Theory\data" />
       <recent name="C:\Users\dai\PycharmProjects\DataAnalytics\day2" />
@@ -52,7 +114,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-af26db0dccfe-c546a90a8094-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-242.26775.22" />
+        <option value="bundled-python-sdk-1f77c24022e5-d902c0275401-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.26830.99" />
       </set>
     </attachedChunks>
   </component>
@@ -81,8 +143,19 @@
       <option name="project" value="LOCAL" />
       <updated>1759547394113</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="commit">
+      <option name="closed" value="true" />
+      <created>1759557564234</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1759557564234</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
+  </component>
+  <component name="UnknownFeatures">
+    <option featureType="com.intellij.fileTypeFactory" implementationName="*.xls" />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="commit" />
